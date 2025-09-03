@@ -1,0 +1,33 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+cdb/
+greybox_tmp/
+*.sof
+*.pof
+*.jic
+*.srf
+*.chg
+*.qws
+*.pin
+*.eqn
+*.summary
+*.bak
+
+# ModelSim / Questa
+simulation/modelsim/
+work/
+transcript
+vsim.wlf
+*.wlf
+*.ucdb
+
+# Logs / temp / editors
+*.log
+*.tmp
+*.cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
